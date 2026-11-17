@@ -1,9 +1,5 @@
 import time
-import asyncio
-import random
-from datetime import datetime
-
-from src._types.common import IntRange
+from datetime import UTC, datetime
 
 
 def get_izoformat_timestamp() -> str:
@@ -14,16 +10,8 @@ def get_izoformat_timestamp() -> str:
         str: the current timestamp.
 
     """
-    return datetime.utcnow().isoformat(timespec='milliseconds') + 'Z'
+    return datetime.now(UTC).isoformat(timespec="milliseconds") + "Z"
 
 
 def get_unix_timestamp() -> str:
     return str(int(time.time() * 1000))
-
-
-async def sleep(value: int | IntRange):
-    if isinstance(value, int):
-        await asyncio.sleep(value)
-    else:
-        random_value = random.randint(value[0], value[1])
-        await asyncio.sleep(random_value)
