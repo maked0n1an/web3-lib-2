@@ -1,0 +1,13 @@
+{
+  "recommendations": [
+    "PKief.material-icon-theme",
+    "PlutoCRown.git-blame-lite",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "charliermarsh.ruff",
+    "ms-python.python",
+    "EditorConfig.EditorConfig",
+    "humao.rest-client",
+    "ms-vscode.makefile-tools"
+  ]
+}
