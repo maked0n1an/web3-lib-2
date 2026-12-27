@@ -1,0 +1,29 @@
+{
+  "ETH": {
+    "address": "0xf20d962a6c8f70c731bd838a3a388d7d48fa6e15",
+    "decimals": 18
+  },
+  "USDC": {
+    "address": "0xB97EF9Ef8734C71904D8002F8b6Bc66Dd9c48a6E",
+    "decimals": 6
+  },
+  "USDT": {
+    "address": "0x9702230A8Ea53601f5cD2dc00fDBc13d4dF4A8c7",
+    "decimals": 6
+  },
+  "USDV": {
+    "address": "0x323665443CEf804A3b5206103304BD4872EA4253",
+    "decimals": 6,
+    "abi_file_name": "USDV"
+  },
+  "FRAX": {
+    "address": "0xD24C2Ad096400B6FBcd2ad8B24E7acBc21A1da64",
+    "decimals": 18
+  },
+  "STG": {
+    "address": "0x6694340fc020c5E6B96567843da2df01b2CE1eb6",
+    "decimals": 18,
+    "name": "Stargate Finance: STG Token",
+    "abi_file_name": "STG"
+  }
+}

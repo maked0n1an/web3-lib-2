@@ -1,0 +1,37 @@
+{
+  "USDC": {
+    "address": "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85",
+    "decimals": 6
+  },
+  "USDT": {
+    "address": "0x94b008aa00579c1307b0ef2c499ad98a8ce58e58",
+    "decimals": 6
+  },
+  "USDC.e": {
+    "address": "0x7F5c764cBc14f9669B88837ca1490cCa17c31607",
+    "decimals": 6
+  },
+  "DAI": {
+    "address": "0xda10009cbd5d07dd0cecc66161fc93d7c9000da1",
+    "decimals": 18
+  },
+  "FRAX": {
+    "address": "0x2E3D870790dC77A83DD1d18184Acc7439A53f475",
+    "decimals": 18
+  },
+  "USDV": {
+    "address": "0x323665443CEf804A3b5206103304BD4872EA4253",
+    "decimals": 6,
+    "abi_file_name": "USDV"
+  },
+  "STG": {
+    "address": "0x296F55F8Fb28E498B858d0BcDA06D955B2Cb3f97",
+    "decimals": 18,
+    "name": "Stargate Finance: STG Token",
+    "abi_file_name": "STG"
+  },
+  "ZRO": {
+    "address": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
+    "decimals": 18
+  }
+}

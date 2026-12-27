@@ -1,0 +1,15 @@
+{
+  "USDC": {
+    "address": "0x04068DA6C83AFCFA0e13ba15A6696662335D5B75",
+    "decimals": 6
+  },
+  "USDC.e": {
+    "address": "0x28a92dde19D9989F39A49905d7C9C2FAc7799bDf",
+    "decimals": 6
+  },
+  "STG": {
+    "address": "0x2f6f07cdcf3588944bf4c42ac74ff24bf56e7590",
+    "decimals": 18,
+    "abi_file_name": "STG"
+  }
+}

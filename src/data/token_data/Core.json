@@ -1,0 +1,14 @@
+{
+  "USDT": {
+    "address": "0x900101d06a7426441ae63e9ab3b9b0f63be145f1",
+    "decimals": 6
+  },
+  "USDC": {
+    "address": "0xa4151B2B3e269645181dCcF2D426cE75fcbDeca9",
+    "decimals": 6
+  },
+  "WCORE": {
+    "address": "0x191e94fa59739e188dce837f7f6978d84727ad01",
+    "decimals": 18
+  }
+}
