@@ -1,10 +1,15 @@
 ### venv template
 # Virtualenv
 # http://iamzed.com/2009/05/07/a-primer-on-virtualenv/
-.vscode/**/*[!settings].json
 .idea
-.DS_Store
-**/results/
+**/.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.venv
+node_modules/
+frontend/node_modules
+frontend/dist
+frontend/.angular
 
 user_data/_inputs/csv/**/*[!.example].csv
 user_data/_inputs/json/**/*[!.example].json
@@ -13,8 +18,6 @@ user_data/_inputs/settings/_global.py
 
 user_data/_outputs/csv/**/*[!.example].csv
 user_data/_outputs/json/**/*[!.example].json
-
-user_data/_outputs/db/*.db
 
 .Python
 [Bb]in
