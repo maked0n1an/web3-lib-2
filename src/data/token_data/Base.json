@@ -1,0 +1,12 @@
+{
+  "USDC": {
+    "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "decimals": 6
+  },
+  "STG": {
+    "address": "0xE3B53AF74a4BF62Ae5511055290838050bf764Df",
+    "decimals": 18,
+    "name": "Stargate Finance: STG Token",
+    "abi_file_name": "STG"
+  }
+}

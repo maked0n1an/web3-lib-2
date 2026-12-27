@@ -1,0 +1,46 @@
+{
+  "ARB": {
+    "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+    "decimals": 18
+  },
+  "DAI": {
+    "address": "0xDA10009cBd5D07dd0CeCc66161FC93D7c9000da1",
+    "decimals": 18
+  },
+  "GETH": {
+    "address": "0xaF7355462240d5a8f3509BD890994AF1022F1948",
+    "decimals": 18
+  },
+  "GETH.lz": {
+    "address": "0xdD69DB25F6D620A7baD3023c5d32761D353D3De9",
+    "decimals": 18
+  },
+  "USDC": {
+    "address": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+    "decimals": 6
+  },
+  "USDC.e": {
+    "address": "0xFF970A61A04b1cA14834A43f5dE4533eBDDB5CC8",
+    "decimals": 6
+  },
+  "USDT": {
+    "address": "0xFd086bC7CD5C481DCC9C85ebE478A1C0b69FCbb9",
+    "decimals": 6
+  },
+  "USDV": {
+    "address": "0x323665443CEf804A3b5206103304BD4872EA4253",
+    "decimals": 6,
+    "abi_file_name": "USDV"
+  },
+  "WBTC": {
+    "address": "0x2f2a2543B76A4166549F7aaB2e75Bef0aefC5B0f",
+    "decimals": 8,
+    "abi_file_name": "WBTC"
+  },
+  "STG": {
+    "address": "0x6694340fc020c5E6B96567843da2df01b2CE1eb6",
+    "decimals": 18,
+    "name": "Stargate Finance: STG Token",
+    "abi_file_name": "STG"
+  }
+}
